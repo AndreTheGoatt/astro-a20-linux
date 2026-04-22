@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Astro A20 Connect
+Comment=Load the audio module for the Astro A20 headset (dongle PC mode)
+Exec=bash -c 'pkexec /usr/local/bin/astro-connect.sh'
+Icon=audio-headset
+Terminal=true
+Type=Application
+Categories=Audio;
